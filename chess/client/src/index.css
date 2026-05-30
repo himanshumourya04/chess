@@ -1,0 +1,101 @@
+/* ======================================================
+   CHESS APP — GLOBAL STYLES
+   Premium Dark Mode + Glassmorphism Design System
+   ====================================================== */
+
+:root {
+  --bg-primary: #0d0f1a;
+  --bg-secondary: #131629;
+  --bg-tertiary: #1a1f35;
+  --bg-glass: rgba(255, 255, 255, 0.04);
+  --bg-glass-hover: rgba(255, 255, 255, 0.08);
+
+  --accent-primary: #7c6fe0;
+  --accent-secondary: #5d9cff;
+  --accent-gold: #f5c842;
+  --accent-success: #4ecb71;
+  --accent-danger: #f55151;
+  --accent-warning: #f5a623;
+
+  --text-primary: #f0f2ff;
+  --text-secondary: #a0a8c8;
+  --text-muted: #5a6080;
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-accent: rgba(124, 111, 224, 0.4);
+
+  --square-light: #ede0c8;
+  --square-dark: #b58763;
+  --square-light-hover: #f5edd8;
+  --square-dark-hover: #c99a77;
+
+  --highlight-selected: rgba(124, 111, 224, 0.75);
+  --highlight-valid: rgba(78, 203, 113, 0.6);
+  --highlight-last-move: rgba(245, 200, 66, 0.45);
+  --highlight-check: rgba(245, 81, 81, 0.75);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --shadow-card: 0 8px 40px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 30px rgba(124, 111, 224, 0.2);
+  --shadow-btn: 0 4px 15px rgba(124, 111, 224, 0.35);
+
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(124, 111, 224, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(93, 156, 255, 0.08) 0%, transparent 50%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(124,111,224,0.4); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(124,111,224,0.7); }
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ── Glass Card ──────────────────────────────────────── */
+.glass-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+/* ── Utility ──────────────────────────────────────────── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+}
